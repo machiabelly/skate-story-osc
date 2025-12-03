@@ -1,0 +1,13 @@
+{
+  "name": "osc-webapp",
+  "version": "1.0.0",
+  "description": "Lightweight OSC message sender webapp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "osc": "^2.4.4",
+    "ws": "^8.16.0"
+  }
+}
